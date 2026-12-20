@@ -1,0 +1,64 @@
+[20-12-2026 10:48:48] You: hiii
+[20-12-2026 10:48:48] Bot: Hi there! Nice to meet you. How can I help?
+[20-12-2026 10:49:02] You: hello
+[20-12-2026 10:49:02] Bot: Hello! Welcome to AI Chatbot. How can I help you?
+[20-12-2026 10:49:15] You: what is java?
+[20-12-2026 10:49:15] Bot: Java is a popular, object-oriented programming language used to build desktop, web and mobile applications.
+[20-12-2026 10:49:32] You: what is oops?
+[20-12-2026 10:49:32] Bot: OOP stands for Object-Oriented Programming. Its four main concepts are Encapsulation, Inheritance, Polymorphism and Abstraction.
+[20-12-2026 10:49:49] You: what is nlp?
+[20-12-2026 10:49:49] Bot: NLP stands for Natural Language Processing. It helps computers process and understand human language.
+[20-12-2026 10:50:02] You: what is ai?
+[20-12-2026 10:50:02] Bot: Artificial Intelligence is the ability of computer systems to perform tasks that normally require human intelligence.
+[20-12-2026 10:50:17] You: what is python?
+[20-12-2026 10:50:17] Bot: Python is a high-level programming language known for its simple and readable syntax.
+[20-12-2026 10:50:30] You: what is html/
+[20-12-2026 10:50:30] Bot: HTML stands for HyperText Markup Language. It is used to structure web pages.
+[20-12-2026 10:50:52] You: thankyou
+[20-12-2026 10:50:52] Bot: Sorry, I don't have an answer for that yet. Try asking me about Java, OOP, AI, NLP or internships.
+[20-12-2026 10:51:13] You: thank you
+[20-12-2026 10:51:13] Bot: You're welcome! Happy to help.
+[20-12-2026 10:51:39] You: what is c++?
+[20-12-2026 10:51:39] Bot: Sorry, I don't have an answer for that yet. Try asking me about Java, OOP, AI, NLP or internships.
+[20-12-2026 10:55:06] You: hii
+[20-12-2026 10:55:06] Bot: Hi there! Nice to meet you. How can I help?
+[20-12-2026 10:59:59] You: who created you?
+[20-12-2026 10:59:59] Bot: I was developed as a Java Programming Internship project.
+[20-12-2026 11:00:28] You: tell me about space
+[20-12-2026 11:00:28] Bot: Sorry, I don't have an answer for that yet. Try asking me about Java, OOP, AI, NLP or internships.
+[20-12-2026 11:00:51] You: hello
+[20-12-2026 11:00:51] Bot: Hello! Welcome to AI Chatbot. How can I help you?
+[20-12-2026 11:03:19] You: what is java
+[20-12-2026 11:03:19] Bot: Java is a popular, object-oriented programming language used to build desktop, web and mobile applications.
+[20-12-2026 11:04:32] You: what is html?
+[20-12-2026 11:04:32] Bot: HTML stands for HyperText Markup Language. It is used to structure web pages.
+[20-12-2026 11:10:41] You: what is java?
+[20-12-2026 11:10:41] Bot: Java is a high-level programming language. It is an object-oriented programming language. Java was developed by James Gosling at Sun Microsystems. It is widely used for desktop and web applications. Java programs can run on different platforms using the JVM.
+[20-12-2026 11:11:14] You: what is oops
+[20-12-2026 11:11:14] Bot: Sorry, I don't have an answer for that yet. Try asking me about Java, OOP, AI, NLP or internships.
+[20-12-2026 11:11:23] You: what is oop?
+[20-12-2026 11:11:23] Bot: OOP stands for Object-Oriented Programming. It organizes programs using classes and objects. The four main concepts are inheritance and encapsulation. The other concepts are polymorphism and abstraction. OOP helps create reusable and maintainable software.
+[20-12-2026 11:11:29] You: what ai?
+[20-12-2026 11:11:29] Bot: Sorry, I don't have an answer for that yet. Try asking me about Java, OOP, AI, NLP or internships.
+[20-12-2026 11:11:44] You: what is artificial intelligence?
+[20-12-2026 11:11:44] Bot: Sorry, I don't have an answer for that yet. Try asking me about Java, OOP, AI, NLP or internships.
+[20-12-2026 11:12:31] You: what is Artificial Intelligence?
+[20-12-2026 11:12:31] Bot: Sorry, I don't have an answer for that yet. Try asking me about Java, OOP, AI, NLP or internships.
+[20-12-2026 11:12:42] You: what is AI?
+[20-12-2026 11:12:42] Bot: AI stands for Artificial Intelligence. It enables computers to perform intelligent tasks. AI systems can process information and recognize patterns. It is used in virtual assistants and chatbots. It is also used in healthcare, education and robotics.
+[20-12-2026 11:12:56] You: what is nlp
+[20-12-2026 11:12:56] Bot: NLP stands for Natural Language Processing. It is a branch of Artificial Intelligence. NLP helps computers understand human language. It is used in chatbots and language translation. It also helps in speech recognition and text analysis.
+[20-12-2026 11:13:08] You: what is python
+[20-12-2026 11:13:08] Bot: Python is a high-level programming language. It is known for its simple and readable syntax. Python supports object-oriented programming. It is used in AI, machine learning and web development. It is also popular for automation and data science.
+[20-12-2026 11:13:12] You: what is ai
+[20-12-2026 11:13:12] Bot: AI stands for Artificial Intelligence. It enables computers to perform intelligent tasks. AI systems can process information and recognize patterns. It is used in virtual assistants and chatbots. It is also used in healthcare, education and robotics.
+[20-12-2026 11:18:19] You: what is html
+[20-12-2026 11:18:19] Bot: HTML stands for HyperText Markup Language. It is used to create the structure of web pages. HTML uses tags and elements to organize content. It can display headings, paragraphs, images and links. It is one of the core technologies of web development.
+[20-12-2026 11:18:31] You: what is css
+[20-12-2026 11:18:31] Bot: CSS stands for Cascading Style Sheets. It is used to style and design web pages. CSS controls colors, fonts, spacing and layouts. It helps make websites attractive and responsive. It works together with HTML and JavaScript.
+[20-12-2026 11:21:47] You: what is java
+[20-12-2026 11:21:47] Bot: Java is a high-level programming language. It is an object-oriented programming language. Java was developed by James Gosling at Sun Microsystems. It is widely used for desktop and web applications. Java programs can run on different platforms using the JVM.
+[20-12-2026 11:23:01] You: what is html
+[20-12-2026 11:23:01] Bot: HTML stands for HyperText Markup Language. It is used to create the structure of web pages. HTML uses tags and elements to organize content. It can display headings, paragraphs, images and links. It is one of the core technologies of web development.
+[20-12-2026 11:24:51] You: write about your self?
+[20-12-2026 11:24:51] Bot: Sorry, I don't have an answer for that yet. Try asking me about Java, OOP, AI, NLP or internships.

@@ -1,0 +1,13 @@
+what is html|HTML stands for HyperText Markup Language.\nIt is used to create the structure of web pages.\nHTML uses tags and elements to organize content.\nIt can display headings, paragraphs, images and links.\nIt is one of the core technologies of web development.
+
+what is css|CSS stands for Cascading Style Sheets.\nIt is used to style and design web pages.\nCSS controls colors, fonts, spacing and layouts.\nIt helps make websites attractive and responsive.\nIt works together with HTML and JavaScript.
+
+what is javascript|JavaScript is a programming language.\nIt is used to make web pages interactive.\nIt can respond to user actions and events.\nJavaScript is commonly used in frontend development.\nIt can also be used for backend development.
+
+what is database|A database is an organized collection of data.\nIt stores information in a structured way.\nUsers can retrieve, update and manage the data.\nDatabases are used in many software applications.\nExamples include MySQL and PostgreSQL.
+
+what is array|An array is a data structure.\nIt stores multiple values of the same data type.\nEach element has an index position.\nArray indexing usually starts from zero in Java.\nArrays help manage collections of related values.
+
+what is algorithm|An algorithm is a step-by-step procedure.\nIt is used to solve a particular problem.\nAlgorithms have a defined sequence of instructions.\nThey help make programs efficient and organized.\nSearching and sorting are common algorithm examples.
+
+what is software|Software is a collection of programs and instructions.\nIt tells a computer how to perform specific tasks.\nSoftware can be used for many different purposes.\nExamples include browsers and office applications.\nSoftware is an important part of computer systems.
